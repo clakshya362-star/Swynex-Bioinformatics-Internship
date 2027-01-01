@@ -1,0 +1,5 @@
+Synthetic practice data
+Source SHA-256 9d2e5ee3c655d258f3e030ef04359aa374d06d8130924bfdba613a755d16c9b8
+T01 PASS | working.csv | Accepted 160 rows (85 control, 75 comparison)
+T02 PASS | 0 bytes | Rejected empty input
+T03 PASS | line 2 raw_count=-1 | Rejected count bounds at line 2

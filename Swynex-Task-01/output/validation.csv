@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,"Accepted 160 rows (85 control, 75 comparison)","Accepted 160 rows (85 control, 75 comparison)",PASS,tests.txt T01
+T02,Missing or empty input,Rejected empty input,Rejected empty input,PASS,tests.txt T02
+T03,Constraint violation,Rejected count bounds at line 2,Rejected count bounds at line 2,PASS,tests.txt T03
