@@ -1,0 +1,8 @@
+SWYNEX | Task 02 | Synthetic gene expression
+Records 160 | Raw zeros 0 | CPM zeros 0
+First row: 3707 / 396066 x 1000000 = 9359.551186 CPM
+T01 PASS | Supplied data | Records 160, first CPM 9359.551186, zero flag false
+T02 PASS | Header only | No records
+T03 PASS | Synthetic size 0 | Nonpositive library size on line 2
+T04 PASS | Synthetic 0/500 | Records 1, first CPM 0.000000, zero flag true
+T05 PASS | Synthetic blank count | Missing or malformed field on line 2

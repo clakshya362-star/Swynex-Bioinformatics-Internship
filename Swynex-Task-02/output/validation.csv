@@ -1,0 +1,6 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,"Records 160, first CPM 9359.551186, zero flag false","Records 160, first CPM 9359.551186, zero flag false",PASS,tests.txt T01
+T02,Missing or empty input,No records,No records,PASS,tests.txt T02
+T03,Constraint violation,Nonpositive library size on line 2,Nonpositive library size on line 2,PASS,tests.txt T03
+T04,Zero count,"Records 1, first CPM 0.000000, zero flag true","Records 1, first CPM 0.000000, zero flag true",PASS,tests.txt T04
+T05,Missing count,Missing or malformed field on line 2,Missing or malformed field on line 2,PASS,tests.txt T05
