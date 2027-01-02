@@ -19,7 +19,7 @@ reproducible research.
 | Task | Project | Status |
 |------|---------|--------|
 | 01 | [Dataset Selection and Data Provenance](./Swynex-Task-01) | ✅ Completed |
-
+| 02 | [Gene Expression Normalization](./Swynex-Task-02) | ✅ Completed |
 ## 🧪 Task 01 – Dataset Selection and Data Provenance
 
 ### Objectives
@@ -43,6 +43,48 @@ reproducible research.
 | Empty input | ✅ Passed |
 | Constraint violation | ✅ Passed |
 
+## 🧬 Task 02 – Gene Expression Normalization
+
+### Objectives
+
+- Normalize gene expression counts using library size
+- Implement Counts Per Million (CPM) normalization
+- Inspect zero and missing counts
+- Validate normalized expression data
+- Maintain reproducible computational workflows
+
+### Normalization Formula
+
+CPM = (Raw Count / Library Size) × 1,000,000
+
+### Dataset Summary
+
+| Parameter | Result |
+|-----------|--------|
+| Total Records | 160 |
+| Normalized Records | 160 |
+| Zero Raw Counts | 0 |
+| Missing Values | 0 |
+| Validation Tests | 5 |
+| Tests Passed | 5 |
+
+### Validation Results
+
+| Test Case | Result |
+|-----------|--------|
+| Normal Input | ✅ Passed |
+| Empty Input | ✅ Passed |
+| Zero Library Size | ✅ Passed |
+| Zero Raw Count | ✅ Passed |
+| Missing Raw Count | ✅ Passed |
+
+### Project Deliverables
+
+- [Python Script](./Swynex-Task-02/normalize.py)
+- [Normalized Dataset](./Swynex-Task-02/output/normalized.csv)
+- [Validation Results](./Swynex-Task-02/output/validation.csv)
+- [Execution Logs](./Swynex-Task-02/output/tests.txt)
+- 
 ## 🛠️ Technologies
 
 - Python
